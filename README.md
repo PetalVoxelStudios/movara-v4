@@ -1,2 +1,2 @@
-# movara-v4
-MOVARA Orbit — Interactive fragrance showcase by PetalVoxel Studios.
+# MOVARA Orbit
+Interactive fragrance showcase. Prototype; prices and imagery subject to approval.
