@@ -1,0 +1,33 @@
+html body header>.logo,html body .house-foot .mark{font:500 21px/26px -apple-system,BlinkMacSystemFont,"SF Pro Display",system-ui,sans-serif!important;letter-spacing:.21em!important;padding-left:.21em;text-decoration:none}
+html body header nav a{white-space:nowrap}
+html body .house-foot{display:block;position:relative;box-sizing:border-box;padding:46px 6vw 26px;background:#f7f4ee!important;color:#302e2b!important;font:400 14px/1.5 -apple-system,system-ui,sans-serif;border-top:1px solid #b8ab953d;text-align:left}
+.house-foot .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2vw;max-width:1340px;margin:auto}
+.house-foot a{color:inherit;display:block;width:fit-content;text-decoration:none;padding:9px 0;font-size:14px}
+.house-foot a:hover,.house-foot a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+.house-foot .mark{margin-left:-.21em}
+.house-foot .tag{font:italic 26px Georgia,serif;margin:5px 0 18px}
+.house-foot small{display:block;max-width:1340px;margin:28px auto 0;padding-top:18px;border-top:1px solid #b8ab9570;color:#675f56;font-size:12px}
+main .brand-story{background:radial-gradient(ellipse at 68% 8%,#fffefa,#f2efe8 55%,#d7cec4)!important;color:#302e2b;min-height:auto!important;padding-block:clamp(60px,9vw,130px)!important}
+body .notes{padding:4svh 6vw 2svh}
+body .notes .layer{min-height:clamp(168px,29svh,320px);gap:16px;padding:24px 0;box-sizing:border-box}
+body .layer span:after{margin-top:14px}
+body .layer h2{font-size:clamp(35px,5.5vw,86px)!important;text-wrap:balance}
+body .question{display:block;text-align:center;margin:0 auto 32px;width:fit-content;padding:14px 4px 5px;color:inherit;border-bottom:1px solid;font:14px system-ui,sans-serif}
+#bag #note{font:14px/1.55 system-ui;color:#413931}
+#bag #askBag{display:block;padding:14px;background:#302e2b;color:#fffaf3;border-radius:30px;text-align:center;margin:16px 0}
+#bag #askBag[hidden]{display:none}
+@media(max-width:700px){
+html body .house-foot{padding:30px 6vw 20px}
+.house-foot .foot-grid{grid-template-columns:1fr 1fr;gap:12px 14px}
+.house-foot .foot-grid>div:first-child{grid-column:1/-1}
+.house-foot .foot-grid>div:last-child{grid-column:1/-1;display:flex;gap:24px;border-top:1px solid #b8ab9560;padding-top:10px}
+.house-foot a{padding:12px 0}
+.house-foot small{margin-top:14px}
+body .notes .layer{min-height:0;gap:15px;padding:32px 0}
+body .notes .layer h2{font-size:clamp(30px,8.4vw,42px)!important;line-height:1.13!important}
+body .notes{padding-block:18px}
+body .layer span{font-size:10px}
+body .layer span:after{margin-top:12px}
+html body main section.beyond-scent{min-height:0!important;padding:42px 7vw 70px!important}
+html body main section.beyond-scent blockquote.fragrance-quote{font-size:clamp(25px,7vw,36px)!important}
+}
