@@ -133,3 +133,6 @@ html body .house-foot{background:#28211c!important;color:#f4ead8!important;paddi
  .care-page .contacts a{flex-direction:row;align-items:center}
 }
 @media(prefers-reduced-motion:reduce){html body header>nav>*,.house-foot a,.collection-nav a{transition:none}}
+/* Keep the original portrait fully composed inside its editorial frame. */
+.about-page .bio figure img{position:absolute;inset:auto 0 0;width:100%;height:94%;max-height:none;object-fit:contain;object-position:center bottom;transform:none}
+@media(max-width:700px){.about-page .bio figure img{height:94%;width:100%;max-height:none}.house-foot .mark{font-size:21px!important}}
