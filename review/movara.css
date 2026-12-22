@@ -31,3 +31,105 @@ body .layer span:after{margin-top:12px}
 html body main section.beyond-scent{min-height:0!important;padding:42px 7vw 70px!important}
 html body main section.beyond-scent blockquote.fragrance-quote{font-size:clamp(25px,7vw,36px)!important}
 }
+
+/* MOVARA house system: one typographic and material language across the collection. */
+@font-face{font-family:Michroma;src:url("michroma.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+:root{--house-height:76px;--house-gold:#9d7950}
+html body header{height:var(--house-height)!important;display:flex!important;flex-direction:row!important;justify-content:space-between!important;align-items:center!important;padding:0 5vw!important;gap:26px!important;background:#eae2d4!important;color:#332b24!important;border-bottom:1px solid #9e89683b!important;position:relative;isolation:isolate}
+html body header>.logo,html body .house-foot .mark{font:400 clamp(19px,2.1vw,31px)/1.3 Michroma,sans-serif!important;letter-spacing:.09em!important;padding:0!important;margin:0!important;display:inline-flex!important;align-items:center;text-decoration:none!important;min-height:44px}
+html body header>nav{display:flex!important;align-items:center;justify-content:flex-end!important;width:auto;gap:5px!important;padding:4px;border:1px solid #8d78564d;border-radius:7px;background:#fff5;box-shadow:0 2px 12px #281c0a08,inset 0 1px 0 #fff6}
+html body header>nav>*{display:inline-flex!important;align-items:center;justify-content:center;min-height:40px;padding:0 19px!important;font:500 12px/1.15 system-ui,sans-serif!important;letter-spacing:.025em!important;color:inherit!important;border:1px solid transparent!important;border-radius:4px!important;background:transparent!important;text-decoration:none!important;transition:background .2s,border-color .2s,color .2s,box-shadow .2s;white-space:nowrap}
+html body header>nav>*:hover,html body header>nav>*:focus-visible{border-color:#a8895c80!important;background:#fff7!important;outline:none}
+html body header>nav>*[aria-current],html body header>nav>*:last-child{background:#4a3b2d!important;color:#fff6e8!important;border-color:#4a3b2d!important;box-shadow:inset 0 1px 0 #fff2,0 2px 5px #281e151d}
+html body header>nav>*[aria-current]:last-child{background:#4a3b2d!important}
+html body header>nav>button{cursor:pointer}
+html body header>nav>*:focus-visible{outline:2px solid #a8895c;outline-offset:2px}
+html body header>nav>*:last-child:hover{background:#62503a!important}
+html body.fragrance-page header{background:transparent!important;color:inherit!important;border-color:#ffffff29!important}
+html body.fragrance-page header>nav{border-color:#ffffff39;background:#ffffff0d;box-shadow:inset 0 1px 0 #ffffff12}
+html body.fragrance-page header>nav>*{color:inherit!important}
+html body.fragrance-page header>nav>*[aria-current],html body.fragrance-page header>nav>*:last-child{background:#ffffff1d!important;color:inherit!important;border-color:#ffffff55!important}
+html body.fragrance-page header>nav>*:hover,html body.fragrance-page header>nav>*:focus-visible{background:#ffffff28!important;border-color:#ffffff75!important}
+body.fragrance-page .stage{height:calc(100svh - var(--house-height))}
+body.home-page .hero{height:calc(100svh - var(--house-height));min-height:max(620px,calc(100svh - var(--house-height)))}
+body.home-page header{background:#e9dfd0!important}
+body.about-page header{background:#2b201b!important;color:#f5e9d7!important;border-color:#b490633b!important}
+body.about-page header>nav{background:#ffffff08;border-color:#b490635c}
+body.about-page header>nav>*[aria-current],body.about-page header>nav>*:last-child{background:#745436!important;border-color:#b4906380!important}
+body.about-page header>nav>*:hover{background:#ffffff18!important;color:#fff7eb!important}
+.money .offer{font:600 10px/1 system-ui,sans-serif!important;letter-spacing:.075em;white-space:nowrap;display:inline-flex;align-items:center;padding:7px 8px;border:1px solid currentColor;border-radius:3px;color:inherit;opacity:.85;align-self:center}
+body .money{align-items:center;gap:12px;flex-wrap:wrap}
+body .stage .purchase .money{gap:12px;flex-wrap:nowrap}
+body .money del{opacity:.72}
+body.shop-page .collection-nav{display:flex;align-items:stretch;gap:0;padding:6px 0 14px;margin:0 6vw 8px;scrollbar-width:thin;scrollbar-color:#ac9575 transparent;border-top:1px solid #9a805a40;border-bottom:1px solid #9a805a50;scroll-snap-type:x proximity;overscroll-behavior-inline:contain}
+body.shop-page .collection-nav>a{flex:0 0 auto;min-height:58px;min-width:140px;border:0;border-right:1px solid #a38c673a;border-bottom:2px solid transparent;border-radius:0;background:transparent;box-shadow:none;backdrop-filter:none;padding:11px 18px 10px;display:flex;gap:10px;align-items:center;color:#514434;white-space:nowrap;font-size:12px;line-height:1.2;scroll-snap-align:start;transition:background .2s,border-color .2s}
+body.shop-page .collection-nav>a::before{content:"";width:7px;height:23px;border-radius:2px;background:var(--scent);box-shadow:inset 1px 0 0 #fff5;flex:none}
+body.shop-page .collection-nav>a[aria-current],body.shop-page .collection-nav>a:hover,body.shop-page .collection-nav>a:focus-visible{background:#c9b59835;border-bottom-color:var(--scent);color:#2d241b}
+body.shop-page .collection-nav>a:focus-visible{outline:1px solid #9d7950;outline-offset:-3px}
+body.shop-page .fragrance{scroll-margin-top:8px}
+html body .house-foot{background:#28211c!important;color:#f4ead8!important;padding:56px 6vw 24px;border-top:1px solid #bca48060;position:relative}
+.house-foot .foot-grid{grid-template-columns:1.2fr 1fr 1.15fr 1.05fr;gap:clamp(20px,3vw,52px);align-items:start}
+.house-foot .foot-brand .tag{color:#c9b89f;margin-top:8px;font:italic clamp(23px,3vw,34px)/1.2 Georgia,serif}
+.house-foot h2{font:500 10px/1.4 system-ui,sans-serif!important;letter-spacing:.16em;text-transform:uppercase;color:#c8ad88;margin:4px 0 12px;padding:0}
+.house-foot .foot-links a{font:400 15px/1.4 system-ui,sans-serif;display:flex;width:100%;align-items:center;justify-content:space-between;gap:8px;padding:12px 0;border-bottom:1px solid #bca48036;color:#f4ead8;text-decoration:none;transition:color .2s,border-color .2s}
+.house-foot .foot-links a svg{width:14px;height:14px;flex:none;color:#bfa17a;transition:transform .2s}
+.house-foot .foot-links a:hover{border-color:#c7a474;color:#fff}
+.house-foot .foot-links a:hover svg{transform:translate(2px,-2px)}
+.house-foot .social-pair{display:flex;align-items:stretch;gap:9px}
+.house-foot a.social-tile{display:flex;flex:1;flex-direction:column;align-items:center;justify-content:center;min-width:74px;min-height:86px;padding:12px 10px;gap:8px;border:1px solid #b9a17e70;border-radius:7px;background:linear-gradient(145deg,#66513a76,#372b23);color:#f4e6cc;text-decoration:none;font-size:11px;transition:background .2s,transform .2s}
+.house-foot a.social-tile svg{width:25px;height:25px}
+.house-foot a.social-tile:hover{background:#685039;transform:translateY(-2px)}
+.house-foot a:focus-visible{outline:2px solid #d1ad75;outline-offset:3px}
+.house-foot small{display:flex;justify-content:space-between;gap:12px;color:#bba98f;border-color:#bca48036}
+.care-page .reading{max-width:920px}
+.care-page .reading h2{padding-top:24px;border-top:1px solid #b7a18875}
+.care-page .contacts a{padding:18px 16px;background:#d6c6af35;border:1px solid #b49c795c;border-radius:7px;margin:12px 0;align-items:center}
+.care-page .contacts .contact-label{display:inline-flex;align-items:center;gap:12px}
+.care-page .contacts svg{height:24px;width:24px;color:#745436}
+.about-page main{background:radial-gradient(ellipse at 28% 30%,#70513b 0%,#37281f 47%,#211a17 100%);color:#f6e9d6;overflow:hidden}
+.about-page .bio{max-width:1480px;padding:clamp(36px,5vw,86px) 6vw;gap:5vw;align-items:center;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.about-page .bio figure{position:relative;align-self:center;isolation:isolate;overflow:hidden;min-height:clamp(440px,55vw,690px);margin:0;display:flex;align-items:flex-end;justify-content:center;border:1px solid #c6a57752;background:radial-gradient(ellipse at 55% 26%,#d8af83 0%,#a77851 32%,#604330 68%,#30231b 100%);box-shadow:0 25px 70px #130e0a4f;filter:none}
+.about-page .portrait-light{position:absolute;inset:0;background:linear-gradient(128deg,#ffffff21 0 25%,transparent 25% 52%,#27190e24 52% 100%);z-index:-1}
+.about-page .bio figure::before{content:"MOVARA";font:400 clamp(26px,6vw,94px)/1 Michroma,sans-serif;letter-spacing:.08em;color:#fff3dd2a;position:absolute;top:7%;left:50%;transform:translateX(-50%);white-space:nowrap;z-index:-1}
+.about-page .bio figure img{width:96%;max-height:none;height:auto;object-fit:contain;object-position:bottom;display:block;filter:drop-shadow(-16px 9px 23px #21160c62);mask-image:linear-gradient(#000 0 80%,#000c 89%,transparent 100%);transform:translateY(3%)}
+.about-page .bio figure::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 61%,#21160c18 75%,#21160cbd 100%);pointer-events:none}
+.about-page .bio figcaption{position:absolute;bottom:5%;left:6%;right:6%;border-top:1px solid #f0d6b07d;padding-top:10px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;z-index:1;color:#fff1dc}
+.about-page .bio figcaption span{font:500 clamp(20px,2.2vw,32px)/1.15 'Cormorant Garamond',Georgia,serif}
+.about-page .bio figcaption small{font:500 9px system-ui;letter-spacing:.13em}
+.about-page .bio article{padding:0;max-width:540px}
+.about-page .bio h1{font-size:clamp(58px,7vw,104px);margin:0 0 22px;color:#faedd9}
+.about-page .bio .lead{color:#e6c69c}
+.about-page .bio article>p:not(.lead){color:#ddcdb9}
+.about-page .editorial-cta{display:inline-flex;align-items:center;gap:24px;padding:14px 19px;border:1px solid #c5a77b8c;border-radius:4px;background:#bd915126;color:#fff0d9;text-decoration:none;margin-top:32px;min-height:48px;font:500 14px system-ui}
+.about-page .editorial-cta:hover{background:#bd91514d}
+@media(max-width:700px){
+ :root{--house-height:102px}
+ html body header{flex-direction:column!important;justify-content:center!important;padding:6px 4vw 8px!important;gap:3px!important}
+ html body header>.logo{font-size:22px!important;min-height:34px}
+ html body header>nav{width:100%!important;justify-content:stretch!important;gap:3px!important;padding:3px}
+ html body header>nav>*{flex:1 1 0;min-width:0;padding:0 4px!important;min-height:40px;font-size:11px!important;letter-spacing:0!important}
+ html body header>nav>*:first-child{flex:1.25 1 0}
+ body.home-page .hero{min-height:max(620px,calc(100svh - var(--house-height)))}
+ body.shop-page .collection-nav{margin-inline:5vw;padding-bottom:11px}
+ body.shop-page .collection-nav>a{min-width:130px;min-height:52px;padding:9px 12px;font-size:12px}
+ body .stage .purchase .money{gap:10px}
+ body .money .offer{font-size:9px;padding:6px 7px}
+ html body .house-foot{padding:34px 6vw 20px}
+ .house-foot .foot-grid{grid-template-columns:1fr 1fr;gap:26px 18px}
+ .house-foot .foot-grid>div:first-child{grid-column:1/-1}
+ .house-foot .foot-grid>div:last-child{grid-column:1/-1;display:block;border-top:1px solid #bca48036;padding-top:18px}
+ .house-foot .foot-links a{font-size:13px;min-height:44px}
+ .house-foot .social-pair{gap:10px}
+ .house-foot a.social-tile{flex:0 1 106px;min-height:76px}
+ .house-foot small{font-size:11px}
+ .about-page .bio{display:flex;flex-direction:column;padding:20px 5vw 42px;gap:26px}
+ .about-page .bio figure{width:100%;min-height:0;aspect-ratio:4/4.5;margin:0;mask-image:none}
+ .about-page .bio figure::before{font-size:clamp(28px,9.2vw,58px);top:7%}
+ .about-page .bio figure img{width:100%;max-height:none;height:auto}
+ .about-page .bio figcaption{bottom:5%;gap:4px}
+ .about-page .bio figcaption small{font-size:8px}
+ .about-page .bio article{padding:0 2vw;margin:0;width:100%}
+ .about-page .bio h1{margin:0 0 16px}
+ .care-page .contacts a{flex-direction:row;align-items:center}
+}
+@media(prefers-reduced-motion:reduce){html body header>nav>*,.house-foot a,.collection-nav a{transition:none}}
